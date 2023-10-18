@@ -1,8 +1,9 @@
 To debug a driver extension ensure that Visual Studio and zenon Runtime are executed in the same user context (same user and same elevation level).
 
-1. In project properties, select tab "Debug" and select as launch setting "Executable". Select the GenericNet.exe file within the zenon installation directory. 
-   Example for zenon version 12. Adjust for the version accordingly:
-`C:\Program Files (x86)\COPA-DATA\zenon Software Platform 12\Engineering\GenericNet.exe`
+1. In project properties, select tab "Debug" and select as launch setting "Executable". Select the GenericNet.exe file within the zenon installation directory.  
+Example for zenon version 12. Adjust for the version accordingly:  
+`C:\Program Files (x86)\COPA-DATA\zenon Software Platform 12\Engineering\GenericNet.exe`  
+Add the option `--ipc=TCP` as a command line argument.
 
 ![](https://github.com/CopaData/DriverExtensions/blob/master/images/VsDebugConfiguration.png)
 
