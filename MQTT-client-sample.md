@@ -3,6 +3,8 @@ The MQTT client sample uses the MQTTnet nuget package. [You'll find further info
 ## Prerequisites
 In order for the MQTT sample to run it is necessary to start the [Mosquitto MQTT broker](https://mosquitto.org/download/).
 
+You can easily run mosquitto using Docker with the start command `docker run -it -p 1883:1883 eclipse-mosquitto:1.6.15-openssl`.
+
 ## General information
 The MQTT driver extension sample publishes *and* subscribes to topics on the MQTT broker. For the topic, the symbolic address of the variable is used. Because of the nature of MQTT this implies, that all values which are published to the broker are also sent back from the broker to the client.
 
